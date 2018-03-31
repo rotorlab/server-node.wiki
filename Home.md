@@ -10,8 +10,4 @@ Rotor libraries are connected to Rotor and Redis servers. The first one controls
 
 When devices make changes in objects, client libraries send generated differences to Rotor server. This differences are applied in database and replicated on the rest of devices which are listening the same object.
 
-Objects are located by JSON paths:
-```
-/chats/chatA
-```
-Check paths page for more info. 
+Check [paths page](https://github.com/rotorlab/server-node/wiki/Paths-and-models) for more info. 
