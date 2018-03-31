@@ -76,7 +76,7 @@ let result = JSON.parse(string)
  
 console.log("birth: " + result.birth)
 ```
-In Android, Rotor works with Java and/or Kotlin apps. For work with JSON objects in Java define classes with the fields of desired model:
+In Android, Rotor works with Java and/or Kotlin apps. For work with JSON objects in Java define classes with the fields of desired model. Rotor libraries work with GSON and make that work for you. Check **object lifecycle interface** page for more documentation:
 ```java
 class User {
  
