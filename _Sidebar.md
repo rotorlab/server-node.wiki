@@ -8,6 +8,6 @@ Home
 
 [4. About](https://github.com/rotorlab/server-node/wiki/4.-About)
 
-   [4.1 Sentinel](https://github.com/rotorlab/server-node/wiki/4.-About#Sentinel)
+* [4.1 Sentinel](https://github.com/rotorlab/server-node/wiki/4.-About#Sentinel)
 
-   [4.2 Workflow Schema](https://github.com/rotorlab/server-node/wiki/4.-About#WorkflowSchema)
+* [4.2 Workflow Schema](https://github.com/rotorlab/server-node/wiki/4.-About#WorkflowSchema)
