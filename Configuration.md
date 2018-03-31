@@ -13,9 +13,7 @@ Implement it on `start()` method:
 const RotorServer = require('rotor-server');
 const RS = new RotorServer();
 RS.start({
-    ready: function () {
-        ...
-    },
+    ready: function () {...},
     config: {
         "server_port": 1507,
         "redis_port": 6379,
