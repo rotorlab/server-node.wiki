@@ -1,4 +1,3 @@
-## Implementation
 Install the package:
 ```bash
 npm install rotor-server --save
