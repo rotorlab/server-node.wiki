@@ -1,7 +1,8 @@
 Home
-1. Redis
 
-2. Implementation
+[1. Redis](https://github.com/rotorlab/server-node/wiki/1.-Redis)
+
+[2. Implementation](https://github.com/rotorlab/server-node/wiki/2.-Implementation)
 
 3. Start
 
