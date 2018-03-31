@@ -25,6 +25,6 @@ data.content = "{...}";
 await this.ask('http://localhost:3000/', data);
 ```
 
-<h1 id="WorkflowSchema"> Workflow Schema </h1>
+<h1 id="workflowschema"> Workflow Schema </h1>
 
 ![schema](https://github.com/rotorlab/server-node/raw/feature/mongodb/schema.png)
