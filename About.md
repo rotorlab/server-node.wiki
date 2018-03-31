@@ -28,3 +28,7 @@ await this.ask('http://localhost:3000/', data);
 <h1 id="workflowschema"> Workflow Schema </h1>
 
 ![schema](https://github.com/rotorlab/server-node/raw/feature/mongodb/schema.png)
+ 
+<h1 id="paths_models"> Paths and models </h1>
+ 
+Objects are located by paths. Les
