@@ -1,1 +1,0 @@
-![schema](https://github.com/rotorlab/server-node/raw/feature/mongodb/schema.png)
