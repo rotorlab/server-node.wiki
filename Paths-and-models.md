@@ -37,6 +37,28 @@ Objects are located in database by paths. Let's imagine we want to generate or w
 }
 ```
  
+### Samples
+
+`/chats/chatA/members`
+```json
+{
+    "774562384": {
+        "rol": "admin"
+    },
+    "775635684": {
+        "rol": "basic"
+    }
+}
+```
+ 
+`/users/774562384`
+```json
+{
+    "name": "John",
+    "birth": 1993
+}
+```
+ 
 ### Models
 It's so easy to work with JSON objects. In JavaScript as associative arrays:
 ```node
@@ -91,24 +113,3 @@ class User {
 ``` 
 In Kotlin you can't work with data classes for JSON de/serialization. Use Java objects instead.
 > I couldn't do GSON work with data class with `var` fields (variables). With `val` fields (values) works, but it's immutable
-### Samples
-
-`/chats/chatA/members`
-```json
-{
-    "774562384": {
-        "rol": "admin"
-    },
-    "775635684": {
-        "rol": "basic"
-    }
-}
-```
- 
-`/users/774562384`
-```json
-{
-    "name": "John",
-    "birth": 1993
-}
-```
