@@ -11,3 +11,6 @@
 * [4.1 Sentinel](https://github.com/rotorlab/server-node/wiki/About#Sentinel)
 
 * [4.2 Workflow Schema](https://github.com/rotorlab/server-node/wiki/About#workflowschema)
+
+* [4.3 Paths](https://github.com/rotorlab/server-node/wiki/About#paths)
+
