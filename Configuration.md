@@ -1,9 +1,10 @@
 Some configuration values are needed for Rotor server:
 ```json
+// default values
 {
     "server_port": 1507,
     "redis_port": 6379,
-    "db_name": "myDatabase",
+    "db_name": "database",
     "debug": true
 }
 ```
@@ -15,10 +16,10 @@ RS.start({
     ready: function () {
         ...
     },
-    config: {          // default values
+    config: {
         "server_port": 1507,
         "redis_port": 6379,
-        "db_name": "database",
+        "db_name": "myDatabase",
         "debug": true
     }
 });
