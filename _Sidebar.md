@@ -7,3 +7,5 @@
 [3. Paths and models](https://github.com/rotorlab/server-node/wiki/Paths-and-models)
  
 [4. Libraries](https://github.com/rotorlab/server-node/wiki/Libraries)
+ 
+[5. Configuration](https://github.com/rotorlab/server-node/wiki/Configuration)
